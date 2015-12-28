@@ -6,6 +6,8 @@ Potential authors should consider submitting their names even if they have not w
 
 One of the reasons for such an early Call For Participation is that the Perl Advent Calendar Editorial Team will work closely with authors to help them with their article.  If you do not speak English as your primary language the editorial team will be happy to work with your article after submission.
 
+Authors are not required to pick a topic / module to write about until September 1st.
+
 ## Details
 
 * [[Editorial Guidelines]] describing what we're looking for in an article
