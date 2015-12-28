@@ -20,6 +20,5 @@ Any questions about the Perl Advent Calendar should be directed to Mark Fowler (
 
 ## Sign-up Process
 
-TODO
-
+Please use the [google forms signup sheet](https://docs.google.com/forms/d/1kbTmK9_7xGO5qOgpws7-tmiibFVLgSvi5oBnBxbri0k/viewform) to sign up
 
