@@ -1,4 +1,4 @@
 # Index
 
-* [[Submissions and Formatting|submitting]]
+* [[Submitting and Formatting]]
 * [[Timeline|timelines]]
