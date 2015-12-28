@@ -12,6 +12,10 @@ One of the reasons for such an early Call For Participation is that the Perl Adv
 * [[Timelines]] for when you'll need to do the various bits
 * [[Submitting and Formatting]] contains details of how to write your article
 
+## Questions
+
+Any questions about the Perl Advent Calendar should be directed to Mark Fowler (mark@twoshortplanks.com)
+
 ## Sign-up Process
 
 TODO
