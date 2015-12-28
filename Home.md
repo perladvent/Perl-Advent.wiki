@@ -7,5 +7,6 @@ The Perl Advent Calendar itself can always be viewed at http://perladvent.org/
 # Index
 
 * [[2016 Call For Participation]]
+* [[Editorial Guidelines]]
 * [[Submitting and Formatting]] Guidelines
 * [[Timeline|timelines]] for your Article
