@@ -3,10 +3,11 @@
 The standard submissions process is as follows:
 
 1. Fork the [GitHub](https://github.com/perladvent/Perl-Advent) repository
-2. In your checkout switch to the branch for this year. For example, for 2016, you should switch to the `y2016`branch (`git checkout y2016`)
-3. Create a file inside the `submissions`folder for the year you're working on (è.g. `vim 2016/submissions/Foo.pod`) and write your article in it
-4. Commit your work (`git add Foo.pod`, `git commit -m 'something`, `git push`)
-5. On the GitHub website create a Pull Request.
+2. Checkout the fork (`git clone http://github.com/<yourusername>/Perl-Advent`) and enter that dir (`cd Perl-Advent`)
+3. In your checkout switch to the branch for this year. For example, for 2016, you should switch to the `y2016`branch (`git checkout y2016`)
+4. Create a file inside the `submissions`folder for the year you're working on (è.g. `vim 2016/submissions/Foo.pod`) and write your article in it
+5. Commit your work (`git add Foo.pod`, `git commit -m 'something`, `git push`)
+6. On the GitHub website create a Pull Request.
 
 Once your article has been scheduled for publication it will be moved to the `articles/yyyy-mm-dd.pod` location.  You should feel free to edit this on your fork and make further changes.
 
