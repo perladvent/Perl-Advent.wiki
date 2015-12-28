@@ -2,7 +2,7 @@
 
 The standard submissions process is as follows:
 
-1. Fork the GitHub repository
+1. Fork the [GitHub](https://github.com/perladvent/Perl-Advent) repository
 2. In your checkout switch to the branch for this year. For example, for 2016, you should switch to the `y2016`branch (`git checkout y2016`)
 3. Create a file inside the `submissions`folder for the year you're working on (è.g. `vim 2016/submissions/Foo.pod`) and write your article in it
 4. Commit your work (`git add Foo.pod`, `git commit -m 'something`, `git push`)
