@@ -28,7 +28,7 @@ Each file starts with a simple RFC822-style header on the first line that must b
     Topic: Foo::Bar
     Author: Mark Fowler <mark@twoshortplanks.com>
 
-The `Topic`should be the name of the module the article is about.  The  `Author` should contain an email address in `<...>` 	and that email address should have a gravitar icon associated with it.  (Both of these however are optional)
+The `Topic`should be the name of the module the article is about.  The  `Author` should contain an email address in `<...>` 	and that email address should have a [gravitar icon](http://www.wikihow.com/Create-a-Gravatar) associated with it.  (Both of these however are optional)
 
 ## The Footer
 
