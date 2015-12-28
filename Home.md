@@ -1,4 +1,10 @@
+# Welcome
+
+This is the Perl Advent Calendar Wiki.  It's designed as a reference for authors (and potential authors) of the Perl Advent Calendar.
+
+The Perl Advent Calendar itself can always be viewed at http://perladvent.org/
+
 # Index
 
-* [[Submitting and Formatting]]
-* [[Timeline|timelines]]
+* [[Submitting and Formatting]] Guidelines
+* [[Timeline|timelines]] for your Article
